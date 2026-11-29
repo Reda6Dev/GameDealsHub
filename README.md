@@ -37,7 +37,7 @@
 
 ## طريقة التثبيت والاستخدام
 
-1. انتقل إلى صفحة [**الإصدارات (Releases)**](https://github.com/Reda6Dev/GameDealsHub/releases) ونزّل أحدث ملف `APK` (`GameDealsHub-v1.2.apk`).
+1. انتقل إلى صفحة [**الإصدارات (Releases)**](https://github.com/Reda6Dev/GameDealsHub/releases) ونزّل أحدث ملف `APK` (`GameDealsHub-v1.3.1-sideload-release.apk`).
 2. افتح الملف على هاتفك الأندرويد (يتطلب **Android 8.0** أو أحدث)، واسمح بالتثبيت من هذا المصدر عند الطلب.
 3. شغّل التطبيق لتصفح الألعاب المجانية وأفضل العروض فوراً، ويمكنك تفعيل الإشعار اليومي من تبويب **الإعدادات**.
 
